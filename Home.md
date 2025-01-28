@@ -1,1 +1,1 @@
-Welcome to the puzzle wiki!
+[Getting Started](https://github.com/santerref/puzzle/wiki/Getting-started)
