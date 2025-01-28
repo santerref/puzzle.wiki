@@ -50,3 +50,11 @@ You can also open Puzzle with this DDEV command:
 ddev launch
 ```
 
+## PhpMyAdmin
+
+If you would like to see the database structure and the data, you can run:
+
+```bash
+ddev phpmyadmin
+```
+
