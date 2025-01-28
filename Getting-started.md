@@ -1,0 +1,52 @@
+Here are some basic steps to get the project up and running on your computer.
+
+The project currently use DDEV for development, so you must download it first: https://ddev.com/
+
+## Clone repository
+
+```bash
+git@github.com:santerref/puzzle.git
+```
+
+```bash
+cd puzzle
+```
+
+## Start DDEV and install dependencies
+
+```bash
+ddev start
+```
+
+```bash
+ddev composer install
+```
+
+```bash
+ddev npm i
+```
+
+## Run Vite
+
+No tests have been made for production build, we only use Vite server.
+
+Run this command in the background in another terminal.
+
+```bash
+ddev vite
+````
+
+## Install and test Puzzle
+
+Once Vite is running, you need to run the installer to create database tables.
+
+Open your browser to: https://cms-custom.ddev.site/install.php
+
+Once the installation is done (blank page), you can test the page builder: https://cms-custom.ddev.site/
+
+You can also open Puzzle with this DDEV command:
+
+```bash
+ddev launch
+```
+
