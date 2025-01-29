@@ -44,9 +44,9 @@ ddev build
 
 Once Vite is running, you need to run the installer to create database tables.
 
-Open your browser to: https://cms-custom.ddev.site/install.php
+Open your browser to: https://puzzle.ddev.site/install.php
 
-Once the installation is done (blank page), you can test the page builder: https://cms-custom.ddev.site/
+Once the installation is done (blank page), you can test the page builder: https://puzzle.ddev.site/
 
 You can also open Puzzle with this DDEV command:
 
