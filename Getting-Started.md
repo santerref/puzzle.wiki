@@ -28,13 +28,17 @@ ddev npm i
 
 ## Run Vite
 
-No tests have been made for production build, we only use Vite server.
-
-Run this command in the background in another terminal.
+Run this command in the background in another terminal to run Vite in server mode:
 
 ```bash
 ddev vite
 ````
+
+Run this command to build assets in production:
+
+```bash
+ddev build
+```
 
 ## Install and test Puzzle
 
