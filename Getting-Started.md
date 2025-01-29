@@ -26,6 +26,14 @@ ddev composer install
 ddev npm i
 ```
 
+## Set environment variables
+
+Copy the `.env.sample` and set the values to your environment (default to DDEV database):
+
+```bash
+cp .env.sample .env
+```
+
 ## Run Vite
 
 Run this command in the background in another terminal to run Vite in server mode:
