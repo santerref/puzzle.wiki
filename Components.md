@@ -4,7 +4,7 @@ Each component will have its field values saved in the database, the rendered HT
 
 During render, if the version is the same, the renderer will be invoked to generate the HTML, but if the version is not the same, the saved HTML will be shown.
 
-That way, the user can choose to update the new component to the newer version.
+That way, the user can choose to update the component to a newer version.
 
 Each component will have a subdirectory for each version with the settings and the asset.
 
