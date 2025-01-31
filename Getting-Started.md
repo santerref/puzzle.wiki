@@ -34,6 +34,14 @@ Copy the `.env.sample` and set the values to your environment (default to DDEV d
 cp .env.sample .env
 ```
 
+## Link storage for public files
+
+Files can be stored in storage/public and storage/private. To see the public files like images, you need to create a symlink.
+
+```bash
+ddev puzzle storage:link
+```
+
 ## Run Vite
 
 Run this command in the background in another terminal to run Vite in server mode:
