@@ -5,7 +5,7 @@ The project currently use DDEV for development, so you must download it first: h
 ## Clone repository
 
 ```bash
-git@github.com:santerref/puzzle.git
+git clone git@github.com:santerref/puzzle.git
 ```
 
 ```bash
