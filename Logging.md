@@ -1,6 +1,6 @@
 Logs files are written into `var/logs`.
 
-We respect [PSR-3](https://www.php-fig.org/psr/psr-3/).
+Comply with [PSR-3](https://www.php-fig.org/psr/psr-3/).
 
 There are 3 files:
 
