@@ -1,1 +1,1 @@
-Definition of a palette and it's feature.
+Definition of a palette and its feature.
