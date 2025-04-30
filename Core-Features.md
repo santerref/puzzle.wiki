@@ -1,5 +1,7 @@
 ## Components
 
+### Layouts
+
 ## Modules
 
 ## Palettes
