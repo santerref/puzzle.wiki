@@ -53,7 +53,7 @@ ddev vite
 Run this command to build assets in production:
 
 ```bash
-ddev build
+ddev vite build
 ```
 
 ## Install and test Puzzle
